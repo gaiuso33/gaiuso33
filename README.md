@@ -106,6 +106,15 @@ A personal dashboard designed to turn daily check-ins into visible progress acro
 
 - **Tech:** TypeScript and web technologies
 - **Focus:** Data visualization, habit tracking, and personal productivity
+- **[Live Demo](https://life-dashboard-neon-ten.vercel.app/)**
+
+### 🗂️ [Student Analytics Dashboard](https://github.com/gaiuso33/student-analytics)
+
+A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. Staff sign in with their own accounts; administrators can enter, import and edit data, while viewers get read-only access.
+
+- **Tech:** JavaScript, Python CSS
+- **Focus:** Data visualization, habit tracking, and personal prod uctivity
+- **[Live Demo](https://github.com/gaiuso33/student-analytics)**
 
 **More projects:** [Explore all repositories →](https://github.com/gaiuso33?tab=repositories)
 
