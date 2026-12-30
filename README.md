@@ -121,10 +121,10 @@ Turns written multiple-choice questions, pasted or from a Word document, into au
 - **Machine Learning Engineer & Data Analyst — The Analyst Team** | January 2024–Present  
   Working on machine learning models, data pipelines, classification projects, and predictive modelling.
 
-- **IT Support Intern — University of Ibadan** | January–April 2025  
+- **IT Support Intern — University of Ibadan** | January–April 2026  
   Supported technical troubleshooting, networking, and infrastructure involving servers, routers, and switches.
 
-- **Junior Web Developer & Software Intern — IITA** | January–June 2024  
+- **Junior Web Developer & Software Intern — IITA** | January–June 2025  
   Contributed to Python automation, data-related scripting, and web development projects.
 
 ---
