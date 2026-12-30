@@ -14,11 +14,9 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 
 ## 👨🏽‍💻 What I'm Working On
 
-- Building web applications with **React, Next.js, JavaScript, and Supabase**.
-- Developing Python applications, REST APIs, and data-driven tools with Flask.
-- Exploring practical machine learning applications, including classification, resume screening, and predictive modelling.
-- Improving software quality through automated testing, Linux, Docker, and CI/CD practices.
-- Developing a student analytics dashboard aimed at helping primary and secondary schools in Nigeria understand academic performance.
+- **[Fraud Detection Service](https://github.com/gaiuso33/fraud-detection)** *(early stage)*: machine learning on the PaySim mobile-money dataset. Data validation and a time-based split are in place; model training comes next, followed by a tested, containerised API.
+- **[Relationship Archive](https://github.com/gaiuso33/relationship-archive)** *(in development)*: a private-by-default app for remembering the people in your life, built with React, TypeScript, FastAPI and PostgreSQL. Sign-in, people, notes and search are built.
+- Building web applications with **Next.js and Supabase** as a software engineering intern at Crop2Cash.
 
 ---
 
@@ -38,6 +36,7 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
@@ -50,6 +49,7 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 ### Databases, Tools & DevOps
 
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -61,60 +61,43 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 
 ## 🚀 Featured Projects
 
-### 📚 [Automated Google Forms Generator](https://github.com/gaiuso33/form-generator-ui)
-
-Transforms written exams, quizzes, and study materials into auto-graded Google Forms.
-
-- **Tech:** Python, NLP, Pandas, Scikit-learn
-- **Focus:** Automation, document processing, and educational technology
-- **[Live Demo](https://form-generator-ui.vercel.app)**
-
-### 📄 [AI-Powered Resume Screener](https://github.com/gaiuso33/resume-checker)
-
-Analyses resumes against job descriptions to identify relevant skills, missing keywords, and areas for improvement.
-
-- **Tech:** Python, Flask, PDF processing, Chart.js
-- **Focus:** Document processing, text analysis, and web application development
-- **[Live Demo](https://resume-checker-main-2.onrender.com)**
-
-### 🍎 [AI-Powered Food Inspection](https://github.com/gaiuso33/AI-Powered-Food-Inspection)
-
-Explores automated classification of fresh and stale fruits and vegetables using machine learning.
-
-- **Tech:** Python, machine learning, image classification
-- **Focus:** Computer vision and practical AI applications
-
-### 🎓 [E-Learning Web App](https://github.com/gaiuso33/e-learning-app)
-
-A learning platform for browsing courses, accessing lessons, and tracking learning progress.
-
-- **Tech:** React, JavaScript, CSS
-- **Focus:** Frontend development, application navigation, and user experience
-- **[Live Demo](https://e-learning-app.vercel.app)**
-
-### 📈 [GPA Calculator](https://github.com/gaiuso33/gpa-calculator-web)
-
-A web application that helps university students calculate and track their academic performance.
-
-- **Tech:** React, JavaScript, CSS
-- **Focus:** Interactive interfaces and academic productivity
-- **[Live Demo](https://gaiuso33.github.io/gpa-calculator-web/)**
-
 ### 🗂️ [Life Dashboard](https://github.com/gaiuso33/life-dashboard)
 
-A personal dashboard designed to turn daily check-ins into visible progress across fitness, finances, and career development.
+An installable, offline-ready dashboard that turns daily check-ins into visible progress across fitness, money and career, with optional end-to-end encrypted cloud sync.
 
-- **Tech:** TypeScript and web technologies
-- **Focus:** Data visualization, habit tracking, and personal productivity
-- **[Live Demo](https://life-dashboard-neon-ten.vercel.app/)**
+- **Tech:** React, TypeScript, Supabase, Vitest, Playwright
+- **Focus:** Privacy, data visualization and habit tracking
+- **[Live Demo](https://life-dashboard-neon-ten.vercel.app/demo)** (sample data)
 
-### 🗂️ [Student Analytics Dashboard](https://github.com/gaiuso33/student-analytics)
+### 🏫 [Student Analytics Dashboard](https://github.com/gaiuso33/student-analytics)
 
-A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. Staff sign in with their own accounts; administrators can enter, import and edit data, while viewers get read-only access.
+Helps schools track grades, GPA trends, course difficulty and students at risk, and follow up with the students who need support. Includes staff roles, class-level access, CSV import and an audit log.
 
-- **Tech:** JavaScript, Python CSS
-- **Focus:** Data visualization, habit tracking, and personal prod uctivity
-- **[Live Demo](https://github.com/gaiuso33/student-analytics)**
+- **Tech:** React, Python, Flask, SQLite, Docker, GitHub Actions
+- **Focus:** Education data, access control and automated testing
+- **[Live Demo](https://student-analytics-dash.netlify.app/)**
+
+### 📈 [GPA Calculator Pro](https://github.com/gaiuso33/gpa-calculator-web)
+
+Calculates GPA, tracks it across semesters and plans the grades needed to reach a target. It works offline and can read a result sheet from a photo or PDF on the device.
+
+- **Tech:** JavaScript, HTML, CSS, PWA, Tesseract.js
+- **Focus:** Academic planning, offline use and privacy
+- **[Live Demo](https://gaiuso33.github.io/gpa-calculator-web/)**
+
+### 📚 Automated Google Forms Generator
+
+Turns written multiple-choice questions, pasted or from a Word document, into auto-graded Google Forms. The source code is private.
+
+- **Tech:** React, Python, FastAPI, Gemini API, Google Forms API
+- **Focus:** Automation and educational technology
+- **[Live Demo](https://form-generator-ui.vercel.app)**
+
+### 🧪 Other projects
+
+- **[Resume Checker](https://github.com/gaiuso33/resume-checker-main):** compares a PDF resume with a job description and reports matched and missing skills. Python, Flask, Chart.js. [Live Demo](https://resume-checker-main-2.onrender.com)
+- **[Food Freshness Classifier](https://github.com/gaiuso33/AI-Powered-Food-Inspection):** classifies fruit and vegetables as fresh or stale from images. Python, TensorFlow/Keras.
+- **[E-Learning Web App](https://github.com/gaiuso33/e-learning-app):** course browsing, enrolment and user accounts. React, Express, MongoDB.
 
 **More projects:** [Explore all repositories →](https://github.com/gaiuso33?tab=repositories)
 
@@ -128,10 +111,10 @@ A web dashboard for schools and departments to track student performance: grades
 - **Machine Learning Engineer & Data Analyst — The Analyst Team** | January 2024–Present  
   Working on machine learning models, data pipelines, classification projects, and predictive modelling.
 
-- **IT Support Intern — University of Ibadan** | January–April 2026 
+- **IT Support Intern — University of Ibadan** | January–April 2025  
   Supported technical troubleshooting, networking, and infrastructure involving servers, routers, and switches.
 
-- **Junior Web Developer & Software Intern — IITA** | January–April 2025  
+- **Junior Web Developer & Software Intern — IITA** | January–June 2024  
   Contributed to Python automation, data-related scripting, and web development projects.
 
 ---
