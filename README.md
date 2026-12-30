@@ -14,7 +14,6 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 
 ## 👨🏽‍💻 What I'm Working On
 
-- **[Fraud Detection Service](https://github.com/gaiuso33/fraud-detection)** *(early stage)*: machine learning on the PaySim mobile-money dataset. Data validation and a time-based split are in place; model training comes next, followed by a tested, containerised API.
 - **[Relationship Archive](https://github.com/gaiuso33/relationship-archive)** *(in development)*: a private-by-default app for remembering the people in your life, built with React, TypeScript, FastAPI and PostgreSQL. Sign-in, people, notes and search are built.
 - Building web applications with **Next.js and Supabase** as a software engineering intern at Crop2Cash.
 
@@ -45,6 +44,7 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1A5C96?style=flat-square)
 
 ### Databases, Tools & DevOps
 
@@ -55,11 +55,21 @@ I'm a Statistics graduate from the **University of Ibadan**, currently pursuing 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🛡️ [Fraud Detection Service](https://github.com/gaiuso33/fraud-detection)
+
+Scores mobile-money payments and picks which ones a person should review, from model training to a tested, monitored API. On synthetic PaySim data, ranking by expected loss protected as much money as a simple rule with 31% fewer alerts, and caught 48% more frauds.
+
+- **Tech:** Python, XGBoost, Scikit-learn, FastAPI, Docker, GitHub Actions, Prometheus, Grafana
+- **Focus:** Honest evaluation, leakage checks and running a model in production style
+- **Try it:** runs with two commands and no dataset. See the [README](https://github.com/gaiuso33/fraud-detection#try-it-in-two-commands)
 
 ### 🗂️ [Life Dashboard](https://github.com/gaiuso33/life-dashboard)
 
