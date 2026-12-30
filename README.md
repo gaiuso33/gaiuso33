@@ -75,6 +75,7 @@ Helps schools track grades, GPA trends, course difficulty and students at risk, 
 
 - **Tech:** React, Python, Flask, SQLite, Docker, GitHub Actions
 - **Focus:** Education data, access control and automated testing
+- **[Live Demo](https://student-analytics-dash.netlify.app/)**
 
 ### 📈 [GPA Calculator Pro](https://github.com/gaiuso33/gpa-calculator-web)
 
